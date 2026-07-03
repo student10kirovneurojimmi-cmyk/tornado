@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cmrbxeik2bvuo"]
+
+[ext_resource type="Script" uid="uid://dj6lyu3sgkrsa" path="res://player.gd" id="1_0e48y"]
+[ext_resource type="Texture2D" uid="uid://0ftpf3bvhbl5" path="res://Gemini_Generated_Image_nmunt8nmunt8nmun.png" id="2_epypp"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0hol4"]
+
+[node name="Node2D" type="Node2D" unique_id=561710393]
+
+[node name="Player" type="CharacterBody2D" parent="." unique_id=1073843732]
+script = ExtResource("1_0e48y")
+
+[node name="Sprite2D" type="Sprite2D" parent="Player" unique_id=1835283591]
+position = Vector2(1475, -207)
+texture = ExtResource("2_epypp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=946332078]
+shape = SubResource("RectangleShape2D_0hol4")
